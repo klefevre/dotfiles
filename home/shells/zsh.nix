@@ -55,7 +55,7 @@
 
     initExtra = ''
       # Rustup stuff
-      export PATH="$HOME/.cargo/bin:$HOME/.hoop/bin:$PATH";
+      export PATH="$HOME/.cargo/bin:$PATH";
 
       # Fix arrow up autosuggestion in history
       bindkey '^[[A' up-line-or-search

@@ -49,9 +49,6 @@
       fortune
       cowsay
     ]
-    ++ lib.optionals stdenv.isDarwin [
-      coreutils # provides `dd` with --status=progress
-    ]
     ++ lib.optionals stdenv.isLinux [
       iputils # provides `ping`, `ifconfig`, ...
       libuuid # `uuidgen` (already pre-installed on mac)
