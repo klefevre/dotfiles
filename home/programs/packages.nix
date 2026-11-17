@@ -33,6 +33,11 @@
       kubeseal
       pg_activity
 
+      # Dev stuff
+      grpcurl
+      just
+      uv
+
       # Nix stuff
       #rnix-lsp
       nixpkgs-fmt
