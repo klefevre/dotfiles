@@ -11,7 +11,6 @@
     casks = [
       "bitwarden"
       "brave-browser"
-      "caffeine"
       "claude"
       "cursor"
       "datagrip"
@@ -34,6 +33,7 @@
       "tailscale-app"
       "transmission"
       "vlc"
+      "vorssaint"
       "whatsapp"
     ];
     masApps = {
