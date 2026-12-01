@@ -41,7 +41,6 @@
 
     localVariables = {
       LANG = "en_US.UTF-8";
-      GPG_TTY = "/dev/ttys000";
       DEFAULT_USER = "klefevre";
       CLICOLOR = 1;
       LSCOLORS = "Gxfxcxdxbxegedabagacad";

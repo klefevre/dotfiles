@@ -28,11 +28,17 @@
 
   environment = {
     shells = [ pkgs.fish pkgs.zsh ];
-    #loginShell = pkgs.fish;
     systemPackages = [ pkgs.coreutils ];
   };
 
   system = {
+    # nix-darwin only manages shells for knownUsers, so set it via activation
+    activationScripts.postActivation.text = ''
+      if [ "$(dscl . -read /Users/klefevre UserShell | awk '{print $2}')" != "/run/current-system/sw/bin/fish" ]; then
+        echo "setting login shell to fish" >&2
+        chsh -s /run/current-system/sw/bin/fish klefevre
+      fi
+    '';
     # configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
     stateVersion = 6;
   };

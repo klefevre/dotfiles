@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   programs.git = {
     enable = true;
@@ -21,6 +22,7 @@
         "ssh://git@gitlab.com/".insteadOf = "https://gitlab.com/";
       };
       push.autoSetupRemote = true;
+      gpg.program = "${pkgs.gnupg}/bin/gpg";
     };
 
     includes = [
@@ -29,6 +31,9 @@
         contents = {
           user.name = "Kévin Lefèvre";
           user.email = "12807736-klefevre1@users.noreply.gitlab.com";
+          user.signingkey = "7793DD5917EE626C695476DFB29F7E89A3EE3ACF";
+          commit.gpgsign = true;
+          tag.gpgsign = true;
         };
       }
     ];

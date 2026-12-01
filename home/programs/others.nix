@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   programs.atuin = {
     enable = true;
@@ -19,6 +20,13 @@
     enable = true;
     # homedir = "${config.home.homeDirectory}/.config/gnupg"; FIXME
     homedir = "/Users/klefevre/.config/gnupg";
+  };
+
+  services.gpg-agent = {
+    enable = true;
+    pinentry.package = pkgs.pinentry_mac;
+    defaultCacheTtl = 28800;
+    maxCacheTtl = 86400;
   };
 
   programs.tealdeer = {
