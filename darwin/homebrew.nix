@@ -7,12 +7,12 @@
       autoUpdate = true;
     };
     taps = [
+      "stablyai/orca"
     ];
     casks = [
       "bitwarden"
       "brave-browser"
       "claude"
-      "cursor"
       "datagrip"
       "discord"
       "element"
@@ -31,6 +31,8 @@
       "proton-pass"
       "protonvpn"
       "slack"
+      "sony-ps-remote-play"
+      "stablyai/orca/orca"
       "tailscale-app"
       "transmission"
       "vlc"
